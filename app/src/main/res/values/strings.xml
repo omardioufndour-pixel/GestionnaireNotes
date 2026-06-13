@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Gestionnaire de Notes</string>
+    <string name="aucune_note">Aucune notes</string>
+    <string name="rechercher">Rechercher</string>
+    <string name="favoris">Favoris</string>
+    <string name="toutes">Toutes</string>
+    <string name="creer">Créer</string>
+    <string name="modifier">Modifier</string>
+    <string name="titre_hint">Titre</string>
+    <string name="contenu_hint">Contenu</string>
+    <string name="erreur_champs">Titre et contenu requis</string>
+</resources>
